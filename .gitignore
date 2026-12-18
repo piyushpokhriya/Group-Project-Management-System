@@ -1,0 +1,15 @@
+# Compiled Java files
+bin/
+*.class
+
+# Environment variables and secrets
+.env
+.env.*
+*.log
+
+# Temporary files
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
